@@ -589,4 +589,566 @@ footer {
 }
 
 
+/* =====================================
+   REDISEÑO DE LA PORTADA
+===================================== */
+
+/* Fondo tecnológico */
+
+.hero-modern {
+    position: relative;
+    max-width: none;
+    width: 100%;
+    min-height: calc(100vh - 75px);
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    justify-content: center;
+
+    gap: 65px;
+    padding: 100px max(30px, calc((100vw - 1200px) / 2));
+
+    overflow: hidden;
+
+    background-image:
+        radial-gradient(
+            ellipse at 75% 45%,
+            rgba(14, 165, 233, 0.13),
+            transparent 45%
+        ),
+        linear-gradient(
+            rgba(56, 189, 248, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(56, 189, 248, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        auto,
+        45px 45px,
+        45px 45px;
+}
+
+/* Presentación */
+
+.hero-modern .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #7dd3fc;
+    background: rgba(14, 165, 233, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+
+    padding: 10px 15px;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.3px;
+
+    margin-bottom: 30px;
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
+}
+
+.hero-modern h1 {
+    font-size: clamp(40px, 4.5vw, 66px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+    margin-bottom: 25px;
+}
+
+.hero-modern h1 span {
+    display: block;
+    color: #38bdf8;
+}
+
+.hero-modern h2 {
+    color: #e2e8f0;
+    font-size: clamp(19px, 2vw, 25px);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.hero-modern .hero-description {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+/* Botones */
+
+.hero-modern .btn-primary {
+    background: linear-gradient(135deg, #0284c7, #0369a1);
+    box-shadow: 0 8px 25px rgba(2, 132, 199, 0.15);
+}
+
+.hero-modern .btn-primary:hover {
+    box-shadow: 0 12px 30px rgba(2, 132, 199, 0.3);
+}
+
+.hero-modern .btn-primary span {
+    margin-left: 8px;
+}
+
+/* Intereses */
+
+.hero-interests {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 40px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.interest-dot {
+    color: #38bdf8;
+}
+
+/* =====================================
+   VENTANA DE CÓDIGO
+===================================== */
+
+.hero-code-wrapper {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-width: 0;
+    max-width: 530px;
+    justify-self: end;
+
+    animation: code-float 6s ease-in-out infinite;
+}
+
+.code-window {
+    background: rgba(15, 23, 42, 0.97);
+    border: 1px solid #334155;
+    border-radius: 16px;
+
+    overflow: hidden;
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        0 0 60px rgba(56, 189, 248, 0.08);
+}
+
+/* Barra superior */
+
+.code-window-header {
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 20px;
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+.window-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.window-controls span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.control-red {
+    background: #fb7185;
+}
+
+.control-yellow {
+    background: #fbbf24;
+}
+
+.control-green {
+    background: #4ade80;
+}
+
+.window-filename {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.window-icon {
+    color: #38bdf8;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Código */
+
+.code-window-body {
+    padding: 30px 22px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 2.2;
+    overflow-x: auto;
+}
+
+.code-line {
+    white-space: pre;
+    min-width: max-content;
+}
+
+.line-number {
+    display: inline-block;
+    width: 30px;
+    color: #64748b;
+    user-select: none;
+}
+
+.code-purple {
+    color: #c084fc;
+}
+
+.code-white {
+    color: #e2e8f0;
+}
+
+.code-blue {
+    color: #7dd3fc;
+}
+
+.code-green {
+    color: #86efac;
+}
+
+.code-comment {
+    color: #64748b;
+    margin-top: 10px;
+}
+
+/* Barra inferior */
+
+.code-window-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 20px;
+    border-top: 1px solid #334155;
+    background: #111c30;
+
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.footer-status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #22c55e;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* Animación flotante */
+
+@keyframes code-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Adaptación a tablets y móviles */
+
+@media (max-width: 1050px) {
+
+    .hero-modern {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 90px 30px;
+        text-align: center;
+    }
+
+    .hero-modern .hero-content {
+        margin: auto;
+    }
+
+    .hero-modern .hero-buttons,
+    .hero-interests {
+        justify-content: center;
+    }
+
+    .hero-code-wrapper {
+        justify-self: center;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .hero-modern {
+        padding: 70px 20px;
+    }
+
+    .hero-badge {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .hero-modern h1 {
+        font-size: 38px;
+    }
+
+    .code-window-body {
+        font-size: 11px;
+        padding: 20px 12px;
+    }
+
+    .code-window-header {
+        padding: 0 12px;
+    }
+
+    .hero-interests {
+        font-size: 11px;
+    }
+}
+
+/* Respetar preferencias de movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-code-wrapper {
+        animation: none;
+    }
+}
+
+
+/* =====================================
+   AJUSTES DE LA NUEVA PORTADA
+===================================== */
+
+/* Ajustar altura y proporciones */
+
+.hero-modern {
+    min-height: calc(100vh - 75px);
+    padding-top: 65px;
+    padding-bottom: 65px;
+    align-items: center;
+}
+
+/* Ventana más compacta */
+
+.code-window-body {
+    padding: 25px 22px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Evitar espacios excesivos entre líneas */
+
+.code-line {
+    display: block;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+    white-space: pre;
+}
+
+/* Eliminar márgenes heredados */
+
+.code-line span {
+    margin: 0;
+}
+
+/* Ajustar la ventana */
+
+.hero-code-wrapper {
+    max-width: 500px;
+}
+
+.code-window {
+    width: 100%;
+}
+
+/* Ajuste en pantallas pequeñas */
+
+@media (max-width: 1050px) {
+
+    .hero-modern {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+}
+
+/* =====================================
+   CORRECCIÓN DEFINITIVA VENTANA CÓDIGO
+===================================== */
+
+.hero-code-wrapper {
+    width: 100%;
+    max-width: 500px;
+}
+
+.code-window {
+    width: 100%;
+}
+
+.code-window-body {
+    padding: 24px 20px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Cada línea debe ocupar solo una fila */
+
+.code-window-body .code-line {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+
+    width: max-content;
+    min-height: 26px;
+
+    margin: 0;
+    padding: 0;
+    line-height: 26px;
+    white-space: pre;
+}
+
+/* Evitar que los estilos generales afecten al código */
+
+.code-window-body .code-line span {
+    display: inline !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 26px;
+}
+
+/* Número de línea */
+
+.code-window-body .line-number {
+    display: inline-block !important;
+    flex: 0 0 25px;
+    color: #64748b;
+}
+
+/* Eliminar separación adicional del comentario */
+
+.code-window-body .code-comment {
+    margin-top: 8px;
+}
+
+/* Ajuste en móviles */
+
+@media (max-width: 550px) {
+
+    .code-window-body {
+        padding: 18px 12px;
+        overflow-x: auto;
+    }
+
+    .code-window-body .code-line span {
+        font-size: 11px;
+    }
+}
+
+.code-window-body,
+.code-window-body .code-line span {
+    font-size: 14px;
+}
+
+
+/* =====================================
+   BARRA DE PROGRESO DE NAVEGACIÓN
+===================================== */
+
+.scroll-progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: transparent;
+    pointer-events: none;
+}
+
+.scroll-progress-bar {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #0284c7,
+        #38bdf8
+    );
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+    transition: width 0.08s linear;
+}
+
+
+/* =====================================
+   ANIMACIONES AL HACER SCROLL
+===================================== */
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+/* Activar animaciones solo con JavaScript */
+
+.reveal.reveal-ready {
+    opacity: 0;
+    transform: translateY(28px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+/* Elemento visible */
+
+.reveal.reveal-ready.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Respetar preferencias de accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal.reveal-ready,
+    .reveal.reveal-ready.visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
+
+
+
 
